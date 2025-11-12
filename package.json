@@ -1,0 +1,48 @@
+{
+  "name": "hak-clarity",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm run search-index && next dev",
+    "build": "npm run search-index && next build",
+    "start": "next start",
+    "lint": "next lint",
+    "search-index": "node scripts/generate-search-index.js"
+  },
+  "dependencies": {
+    "@next/mdx": "^15.1.0",
+    "@stacks/network": "^7.2.0",
+    "@stacks/transactions": "^7.2.0",
+    "gray-matter": "^4.0.3",
+    "highlight.js": "^11.11.0",
+    "next": "^15.1.0",
+    "next-intl": "^4.5.2",
+    "next-mdx-remote": "^5.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "rehype-highlight": "^7.0.0",
+    "remark-gfm": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^9.17.0",
+    "eslint-config-next": "^15.1.0",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/clarity-lang/book.git"
+  },
+  "author": "Marvin Janssen",
+  "license": "CC-BY-NC-SA-4.0",
+  "bugs": {
+    "url": "https://github.com/clarity-lang/book/issues"
+  },
+  "homepage": "https://github.com/clarity-lang/book#readme",
+  "description": "Clarity of Mind is both an introductory as well as a reference book for the Clarity smart contract language."
+}

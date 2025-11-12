@@ -1,0 +1,4 @@
+{
+  "extends": ["next/core-web-vitals", "next/typescript"],
+  "ignorePatterns": ["lib/**", "scripts/**", "build/**", "rollup.config.js"]
+}

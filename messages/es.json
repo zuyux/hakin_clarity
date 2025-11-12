@@ -1,0 +1,32 @@
+{
+  "home": {
+    "title": "hakin_clarity",
+    "description": "Un libro introductorio y de referencia para el lenguaje de contratos inteligentes Clarity",
+    "startReading": "Empezar a Leer",
+    "tryPlayground": "Probar Playground",
+    "features": {
+      "comprehensive": {
+        "title": "📚 Guía Completa",
+        "description": "Desde los conceptos básicos hasta temas avanzados, cubriendo todos los aspectos del desarrollo en Clarity"
+      },
+      "practical": {
+        "title": "🎯 Proyectos Prácticos",
+        "description": "Construye contratos del mundo real incluyendo NFTs, tokens y mercados"
+      },
+      "interactive": {
+        "title": "🔧 Aprendizaje Interactivo",
+        "description": "Prueba el código en el playground integrado con retroalimentación instantánea"
+      }
+    }
+  },
+  "header": {
+    "search": "Buscar en la documentación..."
+  },
+  "sidebar": {
+    "chapters": "Capítulos"
+  },
+  "metadata": {
+    "title": "hakin-clarity - Guía del Lenguaje de Contratos Inteligentes",
+    "description": "Este es un libro tanto introductorio como de referencia para el lenguaje de contratos inteligentes Clarity."
+  }
+}

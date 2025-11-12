@@ -1,0 +1,32 @@
+{
+  "home": {
+    "title": "hakin_clarity",
+    "description": "An introductory and reference book for the Clarity smart contract language",
+    "startReading": "Start Reading",
+    "tryPlayground": "Try Playground",
+    "features": {
+      "comprehensive": {
+        "title": "📚 Comprehensive Guide",
+        "description": "From basics to advanced topics, covering all aspects of Clarity development"
+      },
+      "practical": {
+        "title": "🎯 Practical Projects",
+        "description": "Build real-world contracts including NFTs, tokens, and marketplaces"
+      },
+      "interactive": {
+        "title": "🔧 Interactive Learning",
+        "description": "Test code in the integrated playground with instant feedback"
+      }
+    }
+  },
+  "header": {
+    "search": "Search documentation..."
+  },
+  "sidebar": {
+    "chapters": "Chapters"
+  },
+  "metadata": {
+    "title": "hakin-clarity - Smart Contract Language Guide",
+    "description": "This is both an introductory as well as a reference book for the Clarity smart contract language."
+  }
+}

@@ -1,0 +1,351 @@
+<!DOCTYPE html><!--FfjaH_fwuRdaZFVZPLqK4--><html lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" href="/_next/static/media/e4af272ccee01ff0-s.p.woff2" as="font" crossorigin="" type="font/woff2"/><link rel="stylesheet" href="/_next/static/css/0d5527751bfd089d.css" data-precedence="next"/><link rel="preload" as="script" fetchPriority="low" href="/_next/static/chunks/webpack-55227b9688a0c633.js"/><script src="/_next/static/chunks/4bd1b696-c023c6e3521b1417.js" async=""></script><script src="/_next/static/chunks/255-5d038f43a4c9d328.js" async=""></script><script src="/_next/static/chunks/main-app-cf7a92937f218e82.js" async=""></script><script src="/_next/static/chunks/619-ba102abea3e3d0e4.js" async=""></script><script src="/_next/static/chunks/app/layout-dc1e9c45facecc5d.js" async=""></script><script src="/_next/static/chunks/app/%5Bslug%5D/page-b44634f3b14d0174.js" async=""></script><meta name="next-size-adjust" content=""/><title>hakin-clarity - Smart Contract Language Guide</title><meta name="description" content="This is both an introductory as well as a reference book for the Clarity smart contract language."/><script src="/_next/static/chunks/polyfills-42372ed130431b0a.js" noModule=""></script></head><body class="__className_f367f3"><div hidden=""><!--$--><!--/$--></div><div class="flex min-h-screen"><button class="md:hidden fixed top-4 left-4 z-50 p-2 bg-white dark:bg-gray-800 rounded-lg shadow-lg"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg></button><aside class="fixed md:sticky top-0 left-0 h-screen w-64 bg-white dark:bg-gray-900 border-r border-gray-200 dark:border-gray-700 overflow-y-auto z-50 transition-transform -translate-x-full md:translate-x-0"><div class="p-4"><a class="block mb-6" href="/"><h2 class="text-xl font-bold">hakin-clarity</h2></a><nav><ul class="space-y-1"><li><a class="block py-2 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm" href="/foreword">Foreword</a></li><li><a class="block py-2 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm" href="/ch00-00-introduction">Introduction</a></li><li><a class="block py-2 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm" href="/ch01-00-getting-started">Getting started</a><ul class="ml-4 mt-1 space-y-1"><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch01-01-installing-tools">Installing Clarinet</a></li><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch01-02-clarity-basics">Clarity basics</a></li></ul></li><li><a class="block py-2 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm" href="/ch02-00-types">Types</a><ul class="ml-4 mt-1 space-y-1"><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch02-01-primitive-types">Primitives</a></li><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch02-02-sequence-types">Sequences</a></li><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch02-03-composite-types">Composites</a></li></ul></li><li><a class="block py-2 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm" href="/ch03-00-keywords">Keywords</a></li><li><a class="block py-2 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm" href="/ch04-00-storing-data">Storing data</a><ul class="ml-4 mt-1 space-y-1"><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch04-01-constants">Constants</a></li><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch04-02-variables">Variables</a></li><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch04-03-maps">Maps</a></li></ul></li><li><a class="block py-2 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm" href="/ch05-00-functions">Functions</a><ul class="ml-4 mt-1 space-y-1"><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch05-01-public-functions">Public functions</a></li><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch05-02-private-functions">Private functions</a></li><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch05-03-read-only-functions">Read-only functions</a></li></ul></li><li><a class="block py-2 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm" href="/ch06-00-control-flow">Control flow &amp; error handling</a><ul class="ml-4 mt-1 space-y-1"><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch06-01-asserts">asserts!</a></li><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch06-02-try">try!</a></li><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch06-03-unwrap-flavours">Unwrap flavours</a></li><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch06-04-response-checking">Response checking</a></li></ul></li><li><a class="block py-2 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm" href="/ch07-00-using-clarinet">Using Clarinet</a><ul class="ml-4 mt-1 space-y-1"><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch07-01-creating-a-new-project">Creating a new project</a></li><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch07-02-writing-your-first-contract">Writing your first contract</a></li><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch07-03-interacting-with-your-contract">Interacting with your contract</a></li><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch07-04-testing-your-contract">Testing your contract</a></li></ul></li><li><a class="block py-2 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm" href="/ch08-00-practice-projects">Practice projects</a><ul class="ml-4 mt-1 space-y-1"><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch08-01-time-locked-wallet">Time-locked wallet</a></li><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch08-02-smart-claimant">Smart claimant</a></li><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch08-03-multi-signature-vault">Multi-signature vault</a></li></ul></li><li><a class="block py-2 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm" href="/ch09-00-traits">Traits</a><ul class="ml-4 mt-1 space-y-1"><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch09-01-defining-traits">Defining traits</a></li><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch09-02-implementing-traits">Implementing traits</a></li><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch09-03-passing-traits">Passing traits as arguments</a></li></ul></li><li><a class="block py-2 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm" href="/ch10-00-stacks-improvement-proposals">Stacks Improvement Proposals (SIPs)</a><ul class="ml-4 mt-1 space-y-1"><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch10-01-sip009-nft-standard">SIP009: NFTs or Non-Fungible Tokens</a></li><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch10-02-creating-a-sip009-nft">Creating a SIP009 NFT</a></li><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch10-03-sip010-ft-standard">SIP010: Fungible tokens</a></li><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch10-04-creating-a-sip010-ft">Creating a SIP010 fungible token</a></li></ul></li><li><a class="block py-2 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm" href="/ch11-00-building-a-marketplace">Building a marketplace</a><ul class="ml-4 mt-1 space-y-1"><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch11-01-setup">Setup</a></li><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch11-02-listing-and-cancelling">Listing &amp; cancelling</a></li><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch11-03-fulfilling-listings">Fulfilling listings</a></li><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch11-04-unit-tests">Unit tests</a></li></ul></li><li><a class="block py-2 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm" href="/ch12-00-runtime-cost-analysis">Runtime cost analysis</a></li><li><a class="block py-2 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm" href="/ch13-00-best-practices">Best practices</a><ul class="ml-4 mt-1 space-y-1"><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch13-01-coding-style">Coding style</a></li><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch13-02-what-to-store-on-chain">What to store on-chain</a></li><li><a class="block py-1 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm text-gray-600 dark:text-gray-400" href="/ch13-03-contract-upgradability">Contract upgradability</a></li></ul></li><li><a class="block py-2 px-3 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-sm" href="/ch14-00-links-and-resources">Links and resources</a></li></ul></nav></div></aside><div class="flex-1 flex flex-col"><header class="sticky top-0 z-30 bg-white dark:bg-gray-900 border-b border-gray-200 dark:border-gray-700 px-4 py-3"><div class="flex items-center justify-between"><div class="flex items-center gap-4"><h1 class="text-lg font-semibold hidden md:block">hakin-clarity</h1></div><div class="flex items-center gap-4"><button class="flex items-center gap-2 px-3 py-2 rounded-lg border border-gray-300 dark:border-gray-700 hover:bg-gray-100 dark:hover:bg-gray-900 transition-colors" title="Search (Cmd/Ctrl + K)"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg><span class="hidden md:inline text-sm">Search</span><kbd class="hidden md:inline px-2 py-0.5 text-xs border border-gray-300 dark:border-gray-700 rounded">⌘K</kbd></button><a class="px-4 py-2 bg-black text-white dark:bg-white dark:text-black rounded hover:opacity-80 transition-all text-sm font-medium" href="/playground">Playground</a></div></div></header><main class="flex-1 p-6 md:p-12 max-w-5xl mx-auto w-full"><div class="min-h-screen"><article class="prose max-w-none"><h2>Contract upgradability</h2>
+<p>Once a smart contract is deployed to a blockchain it can no longer be changed.
+It is yet another property that puts smart contract development at odds with
+conventional application development: there is no way to <em>update</em> contract code
+in the future. One cannot simply issue a fix if a bug is later discovered. But
+like any application, usually updates are necessary to move it forward. In this
+chapter we will explore some ways in which developers can build decentralised
+applications that are still upgradable in the future.</p>
+<p>There is no catch-all approach to creating a maximally flexible smart contract
+solution. However, keeping the following principles in mind will go a long way:</p>
+<ul>
+<li>Keep logic separate, do not make one monolithic contract.</li>
+<li>Make contracts stateless whenever possible.</li>
+<li>Do not hardcode principals unless you are absolutely certain you will not have
+to replace them.</li>
+<li>Do not rely on the contract deployer for future upgrades.</li>
+</ul>
+<h3>Monolithic versus modular designs</h3>
+<p>There are certain benefits to fitting all business logic in a single smart
+contract. However, it can be very detrimental when it comes to upgradability. To
+illustrate the problem, imagine a DAO-like smart contract that allows members to
+submit proposals and vote on them. All members can vote but only those that are
+whitelisted can submit proposals. A vote can only be cast once and cannot be
+changed.</p>
+<p>Such a contract might look like the example given below. Logic to manage members
+and whitelisted members has been left out for brevity.</p>
+<pre><code class="hljs language-clarity,{&quot;nonplayable&quot;:true}">(define-constant err-not-whitelisted (err u100))
+(define-constant err-unknown-proposal (err u101))
+(define-constant err-not-member (err u102))
+(define-constant err-already-voted (err u103))
+(define-constant err-voting-ended (err u104))
+
+(define-constant proposal-duration u1440)
+
+(define-data-var proposal-nonce uint u0)
+(define-map proposals uint
+	{
+	proposer: principal,
+	title: (string-ascii 100),
+	end-height: uint,
+	yes-votes: uint,
+	no-votes: uint
+	}
+)
+(define-map proposal-votes {voter: principal, proposal-id: uint} {vote-height: uint, for: bool})
+
+(define-map members principal bool)
+(define-map whitelisted-members principal bool)
+
+(define-read-only (get-proposal (proposal-id uint))
+	(ok (map-get? proposals proposal-id))
+)
+
+(define-public (submit-proposal (title (string-ascii 100)))
+	(let
+		(
+			(proposal-id (+ (var-get proposal-nonce) u1))
+		)
+		(asserts! (default-to false (map-get? whitelisted-members tx-sender)) err-not-whitelisted)
+		(map-set proposals proposal-id
+			{
+			proposer: tx-sender,
+			title: title,
+			end-height: (+ block-height proposal-duration),
+			yes-votes: u0,
+			no-votes: u0
+			}
+		)
+		(var-set proposal-nonce proposal-id)
+		(ok proposal-id)
+	)
+)
+
+(define-read-only (get-vote (member principal) (proposal-id uint))
+	(map-get? proposal-votes {voter: member, proposal-id: proposal-id})
+)
+
+(define-public (vote (for bool) (proposal-id uint))
+	(let
+		(
+			(proposal (unwrap! (map-get? proposals proposal-id) err-unknown-proposal))
+		)
+		(asserts! (default-to false (map-get? members tx-sender)) err-not-member)
+		(asserts! (&lt; block-height (get end-height proposal)) err-voting-ended)
+		(asserts! (is-none (get-vote tx-sender proposal-id)) err-already-voted)
+		(map-set proposal-votes {voter: tx-sender, proposal-id: proposal-id} {vote-height: block-height, for: for})
+		(if for
+			(map-set proposals proposal-id (merge proposal {yes-votes: (+ (get yes-votes proposal) u1)}))
+			(map-set proposals proposal-id (merge proposal {no-votes: (+ (get no-votes proposal) u1)}))
+		)
+		(ok true)
+	)
+)
+</code></pre>
+<p>The code is rather succinct. But which immediate problems can you spot with this
+implementation? The proposal and voting logic are closely coupled. Furthermore,
+the state—that is to say, the stored data—is contained within the same contract.
+The developers will have an extremely hard time if they want to change the rules
+that govern proposal submission. We can reimagine the project as two separate
+contracts, one that stores the proposals and votes, and another contract that is
+allowed to manipulate the data.</p>
+<p><strong>Data storage contract</strong></p>
+<p>The contract that stores the data will only allow one privileged principal to
+change its internal state. The principal itself can also be updated the same
+way.</p>
+<pre><code class="hljs language-clarity,{&quot;nonplayable&quot;:true}">(define-constant err-not-owner (err u100))
+(define-constant err-unknown-proposal (err u101))
+(define-constant err-voting-ended (err u102))
+
+(define-data-var contract-owner principal tx-sender)
+(define-data-var proposal-nonce uint u0)
+(define-map proposals uint
+	{
+	proposer: principal,
+	title: (string-ascii 100),
+	end-height: uint,
+	yes-votes: uint,
+	no-votes: uint
+	}
+)
+(define-map proposal-votes {voter: principal, proposal-id: uint} {vote-height: uint, for: bool})
+
+(define-read-only (is-contract-owner)
+	(ok (asserts! (is-eq contract-caller (var-get contract-owner)) err-not-owner))
+)
+
+(define-read-only (get-contract-owner)
+	(ok (var-get contract-owner))
+)
+
+(define-public (set-contract-owner (new-owner principal))
+	(begin
+		(try! (is-contract-owner))
+		(ok (var-set contract-owner new-owner))
+	)
+)
+
+(define-read-only (get-proposal (proposal-id uint))
+	(map-get? proposals proposal-id)
+)
+
+(define-public (insert-proposal (title (string-ascii 100)) (end-height uint) (proposer principal))
+	(let
+		(
+			(proposal-id (+ (var-get proposal-nonce) u1))
+		)
+		(try! (is-contract-owner))
+		(map-set proposals proposal-id
+			{
+			proposer: proposer,
+			title: title,
+			end-height: end-height,
+			yes-votes: u0,
+			no-votes: u0
+			}
+		)
+		(var-set proposal-nonce proposal-id)
+		(ok proposal-id)
+	)
+)
+
+(define-read-only (get-vote (member principal) (proposal-id uint))
+	(ok (map-get? proposal-votes {voter: member, proposal-id: proposal-id}))
+)
+
+(define-public (set-vote (for bool) (voter principal) (proposal-id uint))
+	(let
+		(
+			(proposal (unwrap! (get-proposal proposal-id) err-unknown-proposal))
+			(previous-vote (get-vote voter proposal-id))
+		)
+		(try! (is-contract-owner))
+		(asserts! (&lt; block-height (get end-height proposal)) err-voting-ended)
+		(map-set proposal-votes {voter: voter, proposal-id: proposal-id} {vote-height: block-height, for: for})
+		
+		;; If the new vote is the same as the previous vote, return (ok true) early.
+		(asserts! (not (is-eq (some for) (get for previous-vote))) (ok true))
+
+		;; Update vote count. If there was a previous vote, then subtract it.
+		;; If the code enters into this expression, then the previous vote must
+		;; be opposite of the new vote. (Because of the prior assertion.)
+		(if for
+			(map-set proposals proposal-id (merge proposal
+				{
+				yes-votes: (+ (get yes-votes proposal) u1),
+				no-votes: (- (get no-votes proposal) (if (is-some previous-vote) u1 u0))
+				})
+			)
+			(map-set proposals proposal-id (merge proposal
+				{
+				yes-votes: (- (get yes-votes proposal) (if (is-some previous-vote) u1 u0)),
+				no-votes: (+ (get no-votes proposal) u1)
+				})
+			)
+		)
+		(ok true)
+	)
+)
+</code></pre>
+<p><strong>Privileged contract</strong></p>
+<p>The privileged contract is meant to become the <code>contract-owner</code> of the storage
+contract above. It will then be the contract that the members interact with. It
+checks if the required conditions to submit a proposal or cast a vote are met
+and will call into the storage contract to update the state. To keep the code
+short, member handling logic has again been omitted. Additionally, in a real
+scenario the privileged contract would need some kind of mechanism to change the
+<code>contract-owner</code> of the storage contract. How this would work will depend on the
+project. Perhaps the members have to signal the switch, or it could even be
+managed by a DAO.</p>
+<p>Assuming such <code>contract-owner</code> update logic exists, one can see how a modular
+approach to smart contract design greatly improves flexibility. Were the
+developers of this hypothetical project to introduce NFTs in the future, they
+could deploy a new privileged contract that requires the <code>tx-sender</code> to own an
+NFT in order to be able to submit a proposal.</p>
+<pre><code class="hljs language-clarity,{&quot;nonplayable&quot;:true}">(define-constant err-not-whitelisted (err u200))
+(define-constant err-not-member (err u201))
+
+(define-constant proposal-duration u1440)
+
+(define-map members principal bool)
+(define-map whitelisted-members principal bool)
+
+(define-public (submit-proposal (title (string-ascii 100)))
+	(begin
+		(asserts! (default-to false (map-get? whitelisted-members tx-sender)) err-not-whitelisted)
+		(contract-call? .proposal-storage insert-proposal title (+ block-height proposal-duration) tx-sender)
+	)
+)
+
+(define-public (vote (for bool) (proposal-id uint))
+	(begin
+		(asserts! (default-to false (map-get? members tx-sender)) err-not-member)
+		(contract-call? .proposal-storage set-vote for tx-sender proposal-id)
+	)
+)
+
+;; tx-sender is the contract deployer on the top level, so we can immediately
+;; make the privileged contract the contract-owner of the storage contract.
+(contract-call? .proposal-storage set-contract-owner (as-contract tx-sender))
+</code></pre>
+<h3>Statelessness</h3>
+<p>Making a project modular is important but one can detect issues even with the
+previous example; namely, the privileged contract still contains state
+concerning user membership. Migrating state from one contract to another is
+tedious and perhaps virtually impossible depending on the amount of data.
+Statelessness is achieved by extracting just the business logic and turning that
+into a separate contract. The <code>members</code> and <code>whitelisted-members</code> data maps can
+also be moved to a new contract—or perhaps even the existing storage
+contract—which is then queried by the privileged contract.</p>
+<pre><code class="hljs language-clarity,{&quot;nonplayable&quot;:true}">(define-constant err-not-owner (err u100))
+(define-constant err-not-member (err u102))
+
+(define-data-var contract-owner principal tx-sender)
+(define-map members principal bool)
+(define-map whitelisted-members principal bool)
+
+(define-read-only (is-contract-owner)
+    (ok (asserts! (is-eq contract-caller (var-get contract-owner)) err-not-owner))
+)
+
+(define-read-only (get-contract-owner)
+    (var-get contract-owner)
+)
+
+(define-read-only (is-member (who principal))
+	(asserts! (default-to false (map-get? members who)) err-not-member)
+)
+
+(define-read-only (is-whitelisted (who principal))
+	(default-to false (map-get? whitelisted-members who))
+)
+
+(define-public (set-member (is-member bool) (who principal))
+	(begin
+		(try! (is-contract-owner))
+		(ok (map-set members who is-member))
+	)
+)
+
+(define-public (set-whitelisted (is-whitelisted bool) (who principal))
+	(begin
+		(try! (is-contract-owner))
+		(ok (map-set whitelisted-members who is-whitelisted))
+	)
+)
+</code></pre>
+<p>The assertions in the privileged contracts are then to be replaced by contract
+calls to the member storage contract:</p>
+<pre><code class="hljs language-clarity,{&quot;nonplayable&quot;:true}">(try! (contract-call? .member-storage is-member tx-sender))
+</code></pre>
+<h3>Hardcoded principals</h3>
+<p>Hardcoding principals in your contracts is another way in which two contracts
+become more tightly coupled. We saw such tight coupling in the privileged
+contract of the previous example. It contains a hardcoded link to the proposal
+storage contract and later the member storage contract. Since the privileged
+contract is now completely stateless, it will be more easily to replace with a
+new contract in the future. Still, let us imagine that we want to remove the
+hardcoded principals so that we can swap them out in the future. In chapter 9 we
+learned about <a href="ch09-03-passing-traits.md#dynamic-dispatch">dynamic dispatch</a>.
+The solution is therefore to move the contract principals themselves to data
+variables and use trait references to call into the appropriate storage
+contract.</p>
+<p>The final vote function and surrounding code would look something like this.</p>
+<pre><code class="hljs language-clarity,{&quot;nonplayable&quot;:true}">(define-data-var member-storage-principal .member-storage)
+(define-data-var proposal-storage-principal .proposal-storage)
+(define-constant err-invalid-member-storage-reference (err u200))
+(define-constant err-invalid-proposal-storage-reference (err u201))
+
+(define-trait member-storage-trait
+	(
+		(is-member (principal) (response bool uint))
+		;; And the rest of the functions...
+	)
+)
+
+(define-trait proposal-storage-trait
+	(
+		(set-vote (bool principal uint) (response bool uint))
+		;; And the rest of the functions...
+	)
+)
+
+(define-public (vote (for bool) (proposal-id uint) (member-storage-ref &lt;member-storage-trait&gt;) (proposal-storage-ref &lt;proposal-storage-trait&gt;))
+    (begin
+		(asserts! (is-eq (contract-of member-storage-ref) (var-get member-storage-principal)) err-invalid-member-storage-reference)
+		(asserts! (is-eq (contract-of proposal-storage-ref) (var-get proposal-storage-principal)) err-invalid-proposal-storage-reference)
+        (try! (contract-call? member-storage-ref is-member tx-sender))
+        (contract-call? proposal-storage-ref set-vote for tx-sender proposal-id)
+    )
+)
+
+;; And the rest of the contract...
+</code></pre>
+<p>It does introduce some state back into the contract, but those variables are
+exclusively used internally.</p>
+<h3>Contract deployer reliance</h3>
+<p>A pattern often seen in Clarity smart contracts is to store the contract
+deployer in a variable, like so:</p>
+<pre><code class="hljs language-clarity,{&quot;nonplayable&quot;:true}">(define-constant contract-deployer tx-sender)
+</code></pre>
+<p>The constant is then later used for authorisation purposes. Such a set up is
+rather brittle if it is a single-signature or <em>n-of-n</em> multi-signature
+principal. The original deployer or deployers could potentially lose the private
+key in the future rendering the authorised functions inaccessible forever. If
+the upgrade mechanism requires can only be invoked by the contract deployer,
+then it puts the project in a tough situation. While the most effective solution
+depends on the project, one should always consider the ramifications of key
+loss. A straightforward stategy is to implement a multi-principal ownership
+model as seen in the
+<a href="ch08-03-multi-signature-vault.md">multi-signature vault practice project</a> or to
+make grant authorised access to a contract with DAO-like capabilities.</p></article><div class="mt-16 flex justify-between items-center border-t border-gray-300 dark:border-gray-700 pt-8"><a class="flex items-center gap-2 px-4 py-2 rounded-lg bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors no-underline" href="/ch13-02-what-to-store-on-chain"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg><span>Previous</span></a><a class="flex items-center gap-2 px-4 py-2 rounded-lg bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors no-underline" href="/ch14-00-links-and-resources"><span>Next</span><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a></div></div><!--$--><!--/$--></main></div></div><script src="/_next/static/chunks/webpack-55227b9688a0c633.js" id="_R_" async=""></script><script>(self.__next_f=self.__next_f||[]).push([0])</script><script>self.__next_f.push([1,"1:\"$Sreact.fragment\"\n2:I[6710,[\"619\",\"static/chunks/619-ba102abea3e3d0e4.js\",\"177\",\"static/chunks/app/layout-dc1e9c45facecc5d.js\"],\"default\"]\n3:I[7314,[\"619\",\"static/chunks/619-ba102abea3e3d0e4.js\",\"177\",\"static/chunks/app/layout-dc1e9c45facecc5d.js\"],\"default\"]\n4:I[9766,[],\"\"]\n5:I[8924,[],\"\"]\n7:I[4431,[],\"OutletBoundary\"]\n9:I[5278,[],\"AsyncMetadataOutlet\"]\nb:I[4431,[],\"ViewportBoundary\"]\nd:I[4431,[],\"MetadataBoundary\"]\ne:\"$Sreact.suspense\"\n10:I[7150,[],\"\"]\n:HL[\"/_next/static/media/e4af272ccee01ff0-s.p.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/css/0d5527751bfd089d.css\",\"style\"]\n"])</script><script>self.__next_f.push([1,"0:{\"P\":null,\"b\":\"FfjaH-fwuRdaZFVZPLqK4\",\"p\":\"\",\"c\":[\"\",\"ch13-03-contract-upgradability\"],\"i\":false,\"f\":[[[\"\",{\"children\":[[\"slug\",\"ch13-03-contract-upgradability\",\"d\"],{\"children\":[\"__PAGE__\",{}]}]},\"$undefined\",\"$undefined\",true],[\"\",[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/css/0d5527751bfd089d.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}]],[\"$\",\"html\",null,{\"lang\":\"en\",\"children\":[\"$\",\"body\",null,{\"className\":\"__className_f367f3\",\"children\":[\"$\",\"div\",null,{\"className\":\"flex min-h-screen\",\"children\":[[\"$\",\"$L2\",null,{}],[\"$\",\"div\",null,{\"className\":\"flex-1 flex flex-col\",\"children\":[[\"$\",\"$L3\",null,{}],[\"$\",\"main\",null,{\"className\":\"flex-1 p-6 md:p-12 max-w-5xl mx-auto w-full\",\"children\":[\"$\",\"$L4\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L5\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":[[[\"$\",\"title\",null,{\"children\":\"404: This page could not be found.\"}],[\"$\",\"div\",null,{\"style\":{\"fontFamily\":\"system-ui,\\\"Segoe UI\\\",Roboto,Helvetica,Arial,sans-serif,\\\"Apple Color Emoji\\\",\\\"Segoe UI Emoji\\\"\",\"height\":\"100vh\",\"textAlign\":\"center\",\"display\":\"flex\",\"flexDirection\":\"column\",\"alignItems\":\"center\",\"justifyContent\":\"center\"},\"children\":[\"$\",\"div\",null,{\"children\":[[\"$\",\"style\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}\"}}],[\"$\",\"h1\",null,{\"className\":\"next-error-h1\",\"style\":{\"display\":\"inline-block\",\"margin\":\"0 20px 0 0\",\"padding\":\"0 23px 0 0\",\"fontSize\":24,\"fontWeight\":500,\"verticalAlign\":\"top\",\"lineHeight\":\"49px\"},\"children\":404}],[\"$\",\"div\",null,{\"style\":{\"display\":\"inline-block\"},\"children\":[\"$\",\"h2\",null,{\"style\":{\"fontSize\":14,\"fontWeight\":400,\"lineHeight\":\"49px\",\"margin\":0},\"children\":\"This page could not be found.\"}]}]]}]}]],[]],\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]}]]}]]}]}]}]]}],{\"children\":[[\"slug\",\"ch13-03-contract-upgradability\",\"d\"],[\"$\",\"$1\",\"c\",{\"children\":[null,[\"$\",\"$L4\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L5\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]]}],{\"children\":[\"__PAGE__\",[\"$\",\"$1\",\"c\",{\"children\":[\"$L6\",null,[\"$\",\"$L7\",null,{\"children\":[\"$L8\",[\"$\",\"$L9\",null,{\"promise\":\"$@a\"}]]}]]}],{},null,false]},null,false]},null,false],[\"$\",\"$1\",\"h\",{\"children\":[null,[[\"$\",\"$Lb\",null,{\"children\":\"$Lc\"}],[\"$\",\"meta\",null,{\"name\":\"next-size-adjust\",\"content\":\"\"}]],[\"$\",\"$Ld\",null,{\"children\":[\"$\",\"div\",null,{\"hidden\":true,\"children\":[\"$\",\"$e\",null,{\"fallback\":null,\"children\":\"$Lf\"}]}]}]]}],false]],\"m\":\"$undefined\",\"G\":[\"$10\",[]],\"s\":false,\"S\":true}\n"])</script><script>self.__next_f.push([1,"12:I[2619,[\"619\",\"static/chunks/619-ba102abea3e3d0e4.js\",\"182\",\"static/chunks/app/%5Bslug%5D/page-b44634f3b14d0174.js\"],\"\"]\n"])</script><script>self.__next_f.push([1,"6:[\"$\",\"div\",null,{\"className\":\"min-h-screen\",\"children\":[[\"$\",\"article\",null,{\"className\":\"prose max-w-none\",\"children\":\"$L11\"}],[\"$\",\"div\",null,{\"className\":\"mt-16 flex justify-between items-center border-t border-gray-300 dark:border-gray-700 pt-8\",\"children\":[[\"$\",\"$L12\",null,{\"href\":\"/ch13-02-what-to-store-on-chain\",\"className\":\"flex items-center gap-2 px-4 py-2 rounded-lg bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors no-underline\",\"children\":[[\"$\",\"svg\",null,{\"className\":\"w-4 h-4\",\"fill\":\"none\",\"stroke\":\"currentColor\",\"viewBox\":\"0 0 24 24\",\"children\":[\"$\",\"path\",null,{\"strokeLinecap\":\"round\",\"strokeLinejoin\":\"round\",\"strokeWidth\":2,\"d\":\"M15 19l-7-7 7-7\"}]}],[\"$\",\"span\",null,{\"children\":\"Previous\"}]]}],[\"$\",\"$L12\",null,{\"href\":\"/ch14-00-links-and-resources\",\"className\":\"flex items-center gap-2 px-4 py-2 rounded-lg bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors no-underline\",\"children\":[[\"$\",\"span\",null,{\"children\":\"Next\"}],[\"$\",\"svg\",null,{\"className\":\"w-4 h-4\",\"fill\":\"none\",\"stroke\":\"currentColor\",\"viewBox\":\"0 0 24 24\",\"children\":[\"$\",\"path\",null,{\"strokeLinecap\":\"round\",\"strokeLinejoin\":\"round\",\"strokeWidth\":2,\"d\":\"M9 5l7 7-7 7\"}]}]]}]]}]]}]\n"])</script><script>self.__next_f.push([1,"13:T7ec,"])</script><script>self.__next_f.push([1,"(define-constant err-not-whitelisted (err u100))\n(define-constant err-unknown-proposal (err u101))\n(define-constant err-not-member (err u102))\n(define-constant err-already-voted (err u103))\n(define-constant err-voting-ended (err u104))\n\n(define-constant proposal-duration u1440)\n\n(define-data-var proposal-nonce uint u0)\n(define-map proposals uint\n\t{\n\tproposer: principal,\n\ttitle: (string-ascii 100),\n\tend-height: uint,\n\tyes-votes: uint,\n\tno-votes: uint\n\t}\n)\n(define-map proposal-votes {voter: principal, proposal-id: uint} {vote-height: uint, for: bool})\n\n(define-map members principal bool)\n(define-map whitelisted-members principal bool)\n\n(define-read-only (get-proposal (proposal-id uint))\n\t(ok (map-get? proposals proposal-id))\n)\n\n(define-public (submit-proposal (title (string-ascii 100)))\n\t(let\n\t\t(\n\t\t\t(proposal-id (+ (var-get proposal-nonce) u1))\n\t\t)\n\t\t(asserts! (default-to false (map-get? whitelisted-members tx-sender)) err-not-whitelisted)\n\t\t(map-set proposals proposal-id\n\t\t\t{\n\t\t\tproposer: tx-sender,\n\t\t\ttitle: title,\n\t\t\tend-height: (+ block-height proposal-duration),\n\t\t\tyes-votes: u0,\n\t\t\tno-votes: u0\n\t\t\t}\n\t\t)\n\t\t(var-set proposal-nonce proposal-id)\n\t\t(ok proposal-id)\n\t)\n)\n\n(define-read-only (get-vote (member principal) (proposal-id uint))\n\t(map-get? proposal-votes {voter: member, proposal-id: proposal-id})\n)\n\n(define-public (vote (for bool) (proposal-id uint))\n\t(let\n\t\t(\n\t\t\t(proposal (unwrap! (map-get? proposals proposal-id) err-unknown-proposal))\n\t\t)\n\t\t(asserts! (default-to false (map-get? members tx-sender)) err-not-member)\n\t\t(asserts! (\u003c block-height (get end-height proposal)) err-voting-ended)\n\t\t(asserts! (is-none (get-vote tx-sender proposal-id)) err-already-voted)\n\t\t(map-set proposal-votes {voter: tx-sender, proposal-id: proposal-id} {vote-height: block-height, for: for})\n\t\t(if for\n\t\t\t(map-set proposals proposal-id (merge proposal {yes-votes: (+ (get yes-votes proposal) u1)}))\n\t\t\t(map-set proposals proposal-id (merge proposal {no-votes: (+ (get no-votes proposal) u1)}))\n\t\t)\n\t\t(ok true)\n\t)\n)\n"])</script><script>self.__next_f.push([1,"11:[[\"$\",\"h2\",null,{\"children\":\"Contract upgradability\"}],\"\\n\",[\"$\",\"p\",null,{\"children\":[\"Once a smart contract is deployed to a blockchain it can no longer be changed.\\nIt is yet another property that puts smart contract development at odds with\\nconventional application development: there is no way to \",[\"$\",\"em\",null,{\"children\":\"update\"}],\" contract code\\nin the future. One cannot simply issue a fix if a bug is later discovered. But\\nlike any application, usually updates are necessary to move it forward. In this\\nchapter we will explore some ways in which developers can build decentralised\\napplications that are still upgradable in the future.\"]}],\"\\n\",[\"$\",\"p\",null,{\"children\":\"There is no catch-all approach to creating a maximally flexible smart contract\\nsolution. However, keeping the following principles in mind will go a long way:\"}],\"\\n\",[\"$\",\"ul\",null,{\"children\":[\"\\n\",[\"$\",\"li\",null,{\"children\":\"Keep logic separate, do not make one monolithic contract.\"}],\"\\n\",[\"$\",\"li\",null,{\"children\":\"Make contracts stateless whenever possible.\"}],\"\\n\",[\"$\",\"li\",null,{\"children\":\"Do not hardcode principals unless you are absolutely certain you will not have\\nto replace them.\"}],\"\\n\",[\"$\",\"li\",null,{\"children\":\"Do not rely on the contract deployer for future upgrades.\"}],\"\\n\"]}],\"\\n\",[\"$\",\"h3\",null,{\"children\":\"Monolithic versus modular designs\"}],\"\\n\",[\"$\",\"p\",null,{\"children\":\"There are certain benefits to fitting all business logic in a single smart\\ncontract. However, it can be very detrimental when it comes to upgradability. To\\nillustrate the problem, imagine a DAO-like smart contract that allows members to\\nsubmit proposals and vote on them. All members can vote but only those that are\\nwhitelisted can submit proposals. A vote can only be cast once and cannot be\\nchanged.\"}],\"\\n\",[\"$\",\"p\",null,{\"children\":\"Such a contract might look like the example given below. Logic to manage members\\nand whitelisted members has been left out for brevity.\"}],\"\\n\",[\"$\",\"pre\",null,{\"children\":[\"$\",\"code\",null,{\"className\":\"hljs language-clarity,{\\\"nonplayable\\\":true}\",\"children\":\"$13\"}]}],\"\\n\",\"$L14\",\"\\n\",\"$L15\",\"\\n\",\"$L16\",\"\\n\",\"$L17\",\"\\n\",\"$L18\",\"\\n\",\"$L19\",\"\\n\",\"$L1a\",\"\\n\",\"$L1b\",\"\\n\",\"$L1c\",\"\\n\",\"$L1d\",\"\\n\",\"$L1e\",\"\\n\",\"$L1f\",\"\\n\",\"$L20\",\"\\n\",\"$L21\",\"\\n\",\"$L22\",\"\\n\",\"$L23\",\"\\n\",\"$L24\",\"\\n\",\"$L25\",\"\\n\",\"$L26\",\"\\n\",\"$L27\",\"\\n\",\"$L28\",\"\\n\",\"$L29\"]\n"])</script><script>self.__next_f.push([1,"14:[\"$\",\"p\",null,{\"children\":\"The code is rather succinct. But which immediate problems can you spot with this\\nimplementation? The proposal and voting logic are closely coupled. Furthermore,\\nthe state—that is to say, the stored data—is contained within the same contract.\\nThe developers will have an extremely hard time if they want to change the rules\\nthat govern proposal submission. We can reimagine the project as two separate\\ncontracts, one that stores the proposals and votes, and another contract that is\\nallowed to manipulate the data.\"}]\n15:[\"$\",\"p\",null,{\"children\":[\"$\",\"strong\",null,{\"children\":\"Data storage contract\"}]}]\n16:[\"$\",\"p\",null,{\"children\":\"The contract that stores the data will only allow one privileged principal to\\nchange its internal state. The principal itself can also be updated the same\\nway.\"}]\n2a:Ta55,"])</script><script>self.__next_f.push([1,"(define-constant err-not-owner (err u100))\n(define-constant err-unknown-proposal (err u101))\n(define-constant err-voting-ended (err u102))\n\n(define-data-var contract-owner principal tx-sender)\n(define-data-var proposal-nonce uint u0)\n(define-map proposals uint\n\t{\n\tproposer: principal,\n\ttitle: (string-ascii 100),\n\tend-height: uint,\n\tyes-votes: uint,\n\tno-votes: uint\n\t}\n)\n(define-map proposal-votes {voter: principal, proposal-id: uint} {vote-height: uint, for: bool})\n\n(define-read-only (is-contract-owner)\n\t(ok (asserts! (is-eq contract-caller (var-get contract-owner)) err-not-owner))\n)\n\n(define-read-only (get-contract-owner)\n\t(ok (var-get contract-owner))\n)\n\n(define-public (set-contract-owner (new-owner principal))\n\t(begin\n\t\t(try! (is-contract-owner))\n\t\t(ok (var-set contract-owner new-owner))\n\t)\n)\n\n(define-read-only (get-proposal (proposal-id uint))\n\t(map-get? proposals proposal-id)\n)\n\n(define-public (insert-proposal (title (string-ascii 100)) (end-height uint) (proposer principal))\n\t(let\n\t\t(\n\t\t\t(proposal-id (+ (var-get proposal-nonce) u1))\n\t\t)\n\t\t(try! (is-contract-owner))\n\t\t(map-set proposals proposal-id\n\t\t\t{\n\t\t\tproposer: proposer,\n\t\t\ttitle: title,\n\t\t\tend-height: end-height,\n\t\t\tyes-votes: u0,\n\t\t\tno-votes: u0\n\t\t\t}\n\t\t)\n\t\t(var-set proposal-nonce proposal-id)\n\t\t(ok proposal-id)\n\t)\n)\n\n(define-read-only (get-vote (member principal) (proposal-id uint))\n\t(ok (map-get? proposal-votes {voter: member, proposal-id: proposal-id}))\n)\n\n(define-public (set-vote (for bool) (voter principal) (proposal-id uint))\n\t(let\n\t\t(\n\t\t\t(proposal (unwrap! (get-proposal proposal-id) err-unknown-proposal))\n\t\t\t(previous-vote (get-vote voter proposal-id))\n\t\t)\n\t\t(try! (is-contract-owner))\n\t\t(asserts! (\u003c block-height (get end-height proposal)) err-voting-ended)\n\t\t(map-set proposal-votes {voter: voter, proposal-id: proposal-id} {vote-height: block-height, for: for})\n\t\t\n\t\t;; If the new vote is the same as the previous vote, return (ok true) early.\n\t\t(asserts! (not (is-eq (some for) (get for previous-vote))) (ok true))\n\n\t\t;; Update vote count. If there was a previous vote, then subtract it.\n\t\t;; If the code enters into this expression, then the previous vote must\n\t\t;; be opposite of the new vote. (Because of the prior assertion.)\n\t\t(if for\n\t\t\t(map-set proposals proposal-id (merge proposal\n\t\t\t\t{\n\t\t\t\tyes-votes: (+ (get yes-votes proposal) u1),\n\t\t\t\tno-votes: (- (get no-votes proposal) (if (is-some previous-vote) u1 u0))\n\t\t\t\t})\n\t\t\t)\n\t\t\t(map-set proposals proposal-id (merge proposal\n\t\t\t\t{\n\t\t\t\tyes-votes: (- (get yes-votes proposal) (if (is-some previous-vote) u1 u0)),\n\t\t\t\tno-votes: (+ (get no-votes proposal) u1)\n\t\t\t\t})\n\t\t\t)\n\t\t)\n\t\t(ok true)\n\t)\n)\n"])</script><script>self.__next_f.push([1,"17:[\"$\",\"pre\",null,{\"children\":[\"$\",\"code\",null,{\"className\":\"hljs language-clarity,{\\\"nonplayable\\\":true}\",\"children\":\"$2a\"}]}]\n18:[\"$\",\"p\",null,{\"children\":[\"$\",\"strong\",null,{\"children\":\"Privileged contract\"}]}]\n"])</script><script>self.__next_f.push([1,"19:[\"$\",\"p\",null,{\"children\":[\"The privileged contract is meant to become the \",[\"$\",\"code\",null,{\"children\":\"contract-owner\"}],\" of the storage\\ncontract above. It will then be the contract that the members interact with. It\\nchecks if the required conditions to submit a proposal or cast a vote are met\\nand will call into the storage contract to update the state. To keep the code\\nshort, member handling logic has again been omitted. Additionally, in a real\\nscenario the privileged contract would need some kind of mechanism to change the\\n\",[\"$\",\"code\",null,{\"children\":\"contract-owner\"}],\" of the storage contract. How this would work will depend on the\\nproject. Perhaps the members have to signal the switch, or it could even be\\nmanaged by a DAO.\"]}]\n"])</script><script>self.__next_f.push([1,"1a:[\"$\",\"p\",null,{\"children\":[\"Assuming such \",[\"$\",\"code\",null,{\"children\":\"contract-owner\"}],\" update logic exists, one can see how a modular\\napproach to smart contract design greatly improves flexibility. Were the\\ndevelopers of this hypothetical project to introduce NFTs in the future, they\\ncould deploy a new privileged contract that requires the \",[\"$\",\"code\",null,{\"children\":\"tx-sender\"}],\" to own an\\nNFT in order to be able to submit a proposal.\"]}]\n"])</script><script>self.__next_f.push([1,"1b:[\"$\",\"pre\",null,{\"children\":[\"$\",\"code\",null,{\"className\":\"hljs language-clarity,{\\\"nonplayable\\\":true}\",\"children\":\"(define-constant err-not-whitelisted (err u200))\\n(define-constant err-not-member (err u201))\\n\\n(define-constant proposal-duration u1440)\\n\\n(define-map members principal bool)\\n(define-map whitelisted-members principal bool)\\n\\n(define-public (submit-proposal (title (string-ascii 100)))\\n\\t(begin\\n\\t\\t(asserts! (default-to false (map-get? whitelisted-members tx-sender)) err-not-whitelisted)\\n\\t\\t(contract-call? .proposal-storage insert-proposal title (+ block-height proposal-duration) tx-sender)\\n\\t)\\n)\\n\\n(define-public (vote (for bool) (proposal-id uint))\\n\\t(begin\\n\\t\\t(asserts! (default-to false (map-get? members tx-sender)) err-not-member)\\n\\t\\t(contract-call? .proposal-storage set-vote for tx-sender proposal-id)\\n\\t)\\n)\\n\\n;; tx-sender is the contract deployer on the top level, so we can immediately\\n;; make the privileged contract the contract-owner of the storage contract.\\n(contract-call? .proposal-storage set-contract-owner (as-contract tx-sender))\\n\"}]}]\n"])</script><script>self.__next_f.push([1,"1c:[\"$\",\"h3\",null,{\"children\":\"Statelessness\"}]\n"])</script><script>self.__next_f.push([1,"1d:[\"$\",\"p\",null,{\"children\":[\"Making a project modular is important but one can detect issues even with the\\nprevious example; namely, the privileged contract still contains state\\nconcerning user membership. Migrating state from one contract to another is\\ntedious and perhaps virtually impossible depending on the amount of data.\\nStatelessness is achieved by extracting just the business logic and turning that\\ninto a separate contract. The \",[\"$\",\"code\",null,{\"children\":\"members\"}],\" and \",[\"$\",\"code\",null,{\"children\":\"whitelisted-members\"}],\" data maps can\\nalso be moved to a new contract—or perhaps even the existing storage\\ncontract—which is then queried by the privileged contract.\"]}]\n"])</script><script>self.__next_f.push([1,"1e:[\"$\",\"pre\",null,{\"children\":[\"$\",\"code\",null,{\"className\":\"hljs language-clarity,{\\\"nonplayable\\\":true}\",\"children\":\"(define-constant err-not-owner (err u100))\\n(define-constant err-not-member (err u102))\\n\\n(define-data-var contract-owner principal tx-sender)\\n(define-map members principal bool)\\n(define-map whitelisted-members principal bool)\\n\\n(define-read-only (is-contract-owner)\\n    (ok (asserts! (is-eq contract-caller (var-get contract-owner)) err-not-owner))\\n)\\n\\n(define-read-only (get-contract-owner)\\n    (var-get contract-owner)\\n)\\n\\n(define-read-only (is-member (who principal))\\n\\t(asserts! (default-to false (map-get? members who)) err-not-member)\\n)\\n\\n(define-read-only (is-whitelisted (who principal))\\n\\t(default-to false (map-get? whitelisted-members who))\\n)\\n\\n(define-public (set-member (is-member bool) (who principal))\\n\\t(begin\\n\\t\\t(try! (is-contract-owner))\\n\\t\\t(ok (map-set members who is-member))\\n\\t)\\n)\\n\\n(define-public (set-whitelisted (is-whitelisted bool) (who principal))\\n\\t(begin\\n\\t\\t(try! (is-contract-owner))\\n\\t\\t(ok (map-set whitelisted-members who is-whitelisted))\\n\\t)\\n)\\n\"}]}]\n"])</script><script>self.__next_f.push([1,"1f:[\"$\",\"p\",null,{\"children\":\"The assertions in the privileged contracts are then to be replaced by contract\\ncalls to the member storage contract:\"}]\n20:[\"$\",\"pre\",null,{\"children\":[\"$\",\"code\",null,{\"className\":\"hljs language-clarity,{\\\"nonplayable\\\":true}\",\"children\":\"(try! (contract-call? .member-storage is-member tx-sender))\\n\"}]}]\n21:[\"$\",\"h3\",null,{\"children\":\"Hardcoded principals\"}]\n"])</script><script>self.__next_f.push([1,"22:[\"$\",\"p\",null,{\"children\":[\"Hardcoding principals in your contracts is another way in which two contracts\\nbecome more tightly coupled. We saw such tight coupling in the privileged\\ncontract of the previous example. It contains a hardcoded link to the proposal\\nstorage contract and later the member storage contract. Since the privileged\\ncontract is now completely stateless, it will be more easily to replace with a\\nnew contract in the future. Still, let us imagine that we want to remove the\\nhardcoded principals so that we can swap them out in the future. In chapter 9 we\\nlearned about \",[\"$\",\"a\",null,{\"href\":\"ch09-03-passing-traits.md#dynamic-dispatch\",\"children\":\"dynamic dispatch\"}],\".\\nThe solution is therefore to move the contract principals themselves to data\\nvariables and use trait references to call into the appropriate storage\\ncontract.\"]}]\n"])</script><script>self.__next_f.push([1,"23:[\"$\",\"p\",null,{\"children\":\"The final vote function and surrounding code would look something like this.\"}]\n2b:T46f,"])</script><script>self.__next_f.push([1,"(define-data-var member-storage-principal .member-storage)\n(define-data-var proposal-storage-principal .proposal-storage)\n(define-constant err-invalid-member-storage-reference (err u200))\n(define-constant err-invalid-proposal-storage-reference (err u201))\n\n(define-trait member-storage-trait\n\t(\n\t\t(is-member (principal) (response bool uint))\n\t\t;; And the rest of the functions...\n\t)\n)\n\n(define-trait proposal-storage-trait\n\t(\n\t\t(set-vote (bool principal uint) (response bool uint))\n\t\t;; And the rest of the functions...\n\t)\n)\n\n(define-public (vote (for bool) (proposal-id uint) (member-storage-ref \u003cmember-storage-trait\u003e) (proposal-storage-ref \u003cproposal-storage-trait\u003e))\n    (begin\n\t\t(asserts! (is-eq (contract-of member-storage-ref) (var-get member-storage-principal)) err-invalid-member-storage-reference)\n\t\t(asserts! (is-eq (contract-of proposal-storage-ref) (var-get proposal-storage-principal)) err-invalid-proposal-storage-reference)\n        (try! (contract-call? member-storage-ref is-member tx-sender))\n        (contract-call? proposal-storage-ref set-vote for tx-sender proposal-id)\n    )\n)\n\n;; And the rest of the contract...\n"])</script><script>self.__next_f.push([1,"24:[\"$\",\"pre\",null,{\"children\":[\"$\",\"code\",null,{\"className\":\"hljs language-clarity,{\\\"nonplayable\\\":true}\",\"children\":\"$2b\"}]}]\n25:[\"$\",\"p\",null,{\"children\":\"It does introduce some state back into the contract, but those variables are\\nexclusively used internally.\"}]\n26:[\"$\",\"h3\",null,{\"children\":\"Contract deployer reliance\"}]\n27:[\"$\",\"p\",null,{\"children\":\"A pattern often seen in Clarity smart contracts is to store the contract\\ndeployer in a variable, like so:\"}]\n28:[\"$\",\"pre\",null,{\"children\":[\"$\",\"code\",null,{\"className\":\"hljs language-clarity,{\\\"nonplayable\\\":true}\",\"children\":\"(define-constant contract-deployer tx-sender)\\n\"}]}]\n"])</script><script>self.__next_f.push([1,"29:[\"$\",\"p\",null,{\"children\":[\"The constant is then later used for authorisation purposes. Such a set up is\\nrather brittle if it is a single-signature or \",[\"$\",\"em\",null,{\"children\":\"n-of-n\"}],\" multi-signature\\nprincipal. The original deployer or deployers could potentially lose the private\\nkey in the future rendering the authorised functions inaccessible forever. If\\nthe upgrade mechanism requires can only be invoked by the contract deployer,\\nthen it puts the project in a tough situation. While the most effective solution\\ndepends on the project, one should always consider the ramifications of key\\nloss. A straightforward stategy is to implement a multi-principal ownership\\nmodel as seen in the\\n\",[\"$\",\"a\",null,{\"href\":\"ch08-03-multi-signature-vault.md\",\"children\":\"multi-signature vault practice project\"}],\" or to\\nmake grant authorised access to a contract with DAO-like capabilities.\"]}]\n"])</script><script>self.__next_f.push([1,"c:[[\"$\",\"meta\",\"0\",{\"charSet\":\"utf-8\"}],[\"$\",\"meta\",\"1\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}]]\n8:null\n"])</script><script>self.__next_f.push([1,"a:{\"metadata\":[[\"$\",\"title\",\"0\",{\"children\":\"hakin-clarity - Smart Contract Language Guide\"}],[\"$\",\"meta\",\"1\",{\"name\":\"description\",\"content\":\"This is both an introductory as well as a reference book for the Clarity smart contract language.\"}]],\"error\":null,\"digest\":\"$undefined\"}\n"])</script><script>self.__next_f.push([1,"f:\"$a:metadata\"\n"])</script></body></html>
